@@ -149,6 +149,8 @@
 
 - Evaluate large OpenCode policy files during setup and doctor, and show which file denies access to REA. [#19788](https://github.com/morluto/rea/pull/19788). Thanks @ShuaixinHuang01.
 
+- Reduce read calls when inspecting Unix ar archives with closely spaced member headers.
+
 - Report unexplained bytes in XAR headers and compressed tables of contents in macOS package coverage. Flag a declared TOC size that disagrees with the decoded data. [#19865](https://github.com/morluto/rea/pull/19865). Thanks @PCTEJA.
 
 - Check macOS installer cpio headers against their stored bytes and preserve earlier entries when a later header is invalid. [#20078](https://github.com/morluto/rea/pull/20078). Thanks @xu91102.
@@ -176,6 +178,8 @@
 - Preserve complete Android vbmeta coverage for verified NUL padding. Report unexplained or unexamined trailing bytes with their count and starting offset while retaining parsed descriptors and stored children. [#20058](https://github.com/morluto/rea/pull/20058) Thanks @Plastic-time.
 
 - Describe rejected MCP arguments against the tool's input contract when the compact schema omits nested rules.
+
+- Return an MCP Invalid Params error for malformed percent-encoding in retained Evidence resource URIs. [#20320](https://github.com/morluto/rea/pull/20320). Thanks @2SinceJuly.
 
 - Keep the final process capture cleanup update when a delayed live sample arrives while the progress receiver is busy. [#19607](https://github.com/morluto/rea/pull/19607). Thanks @ShuaixinHuang01.
 
@@ -304,6 +308,8 @@
 - Terminate Unity LZMA decode workers when another listener stops abort propagation and dispose abort listeners on completion. [#19477](https://github.com/morluto/rea/pull/19477). Thanks @xu91102.
 
 - Cancel queued firmware inspections promptly while an earlier request is still running. [#19767](https://github.com/morluto/rea/pull/19767). Thanks @xu91102 and @ShuaixinHuang.
+
+- Speed up ESP image inspection when large ranges contain only erased flash.
 
 - Settle pending reads when the UEFI LZMA frame reader closes. [#19654](https://github.com/morluto/rea/pull/19654). Thanks @ShuaixinHuang01.
 
